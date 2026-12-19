@@ -1,4 +1,3 @@
-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/EvadeEvent"))()
 print(" Активирован фарм вещей")
 local WAIT_TIME = 300       -- Время ожидания в секундах (10 минут)

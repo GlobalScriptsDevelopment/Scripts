@@ -7,9 +7,9 @@
 -- UserRoblox    - exact Roblox username (matched case-insensitively on launch)
 return {
     {
-        UserFunpay = "Rob4ik02",
+        UserFunpay = "Tester1",
         Subscription = "Pro",
-        UserRoblox = "MilkyWayBest1",
+        UserRoblox = "MilkyWayBest2",
     },
     {
         UserFunpay = "ExampleBuyer",

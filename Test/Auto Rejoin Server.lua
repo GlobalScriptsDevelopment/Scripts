@@ -1,4 +1,4 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/EvadeEvent"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GlobalScriptsDevelopment/Scripts/refs/heads/main/Games/Uploaded/Evade/Script.lua"))()
 print(" Активирован фарм вещей")
 local WAIT_TIME = 300       -- Время ожидания в секундах (10 минут)
 local PLACE_ID = game.PlaceId -- Идентификатор текущей игры

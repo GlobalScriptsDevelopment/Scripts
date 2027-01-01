@@ -1,6 +1,6 @@
 loadstring(game:HttpGet("https://raw.githubusercontent.com/GlobalScriptsDevelopment/Scripts/refs/heads/main/Games/Uploaded/Evade/Script.lua"))()
 print(" Активирован фарм вещей")
-local WAIT_TIME = 300       -- Время ожидания в секундах (10 минут)
+local WAIT_TIME = 600       -- Время ожидания в секундах (10 минут)
 local PLACE_ID = game.PlaceId -- Идентификатор текущей игры
 local CURSOR_COLOR = Color3.fromRGB(255, 0, 0) -- Цвет курсора (сейчас красный)
 local CURSOR_SIZE = 15       -- Размер курсора в пикселях

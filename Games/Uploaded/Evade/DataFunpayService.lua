@@ -17,6 +17,11 @@ return {
         UserRoblox = "8h8ph",
     },
     {
+        UserFunpay = "Anagelt",
+        Subscription = "Pro",
+        UserRoblox = "drakonchik24820",
+    },
+    {
         UserFunpay = "ExampleBuyer",
         Subscription = "Basic",
         UserRoblox = "ExampleRobloxName",
